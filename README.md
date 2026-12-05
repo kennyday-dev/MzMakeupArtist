@@ -1,4 +1,3 @@
-[Mz Makeup Artist_ Makeup & Hairdo Wisuda, Party, Sangjit, Pre-Wedding.html](https://github.com/user-attachments/files/35913685/Mz.Makeup.Artist_.Makeup.Hairdo.Wisuda.Party.Sangjit.Pre-Wedding.html)
 <!DOCTYPE html>
 <html lang="id">
 <head>
