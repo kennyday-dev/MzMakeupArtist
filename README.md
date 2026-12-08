@@ -1,4 +1,3 @@
-<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="utf-8">
@@ -171,7 +170,6 @@ footer p{opacity:.8;font-size:.92rem}
 <section class="hero"><div class="wrap">
 <h1>Makeup &amp; Hairdo<br>Tangerang</h1>
 <p class="lead">Sempurnakan momen wisuda, party, bridesmaid, sangjit, engagement, hingga pre-wedding dengan tampilan yang rapi, segar, dan berkelas.</p>
-<div class="cta"><a class="btn ghost" href="#layanan">Layanan</a><a class="btn" href="#booking">Estimasi Harga &amp; Booking</a><a class="btn ghost" href="#portofolio">Gallery</a></div>
 <div class="shades" aria-hidden="true"><span style="background:#121212"></span><span style="background:#ffffff"></span><span style="background:#f4d3dc"></span><span style="background:#dcd3f0"></span><span style="background:#cfe7dc"></span><span style="background:#f7dfcd"></span><span style="background:#d2e2f3"></span></div>
 <div class="facts"><span><b>Makeup + hairdo</b> dalam satu paket</span><span><b>Retouch</b> tersedia untuk paket tertentu</span><span><b>Booking</b> mudah lewat WhatsApp</span></div>
 </div></section>
