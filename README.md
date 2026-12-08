@@ -36,11 +36,11 @@ main>section:nth-of-type(even){background:var(--surf)}
 header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:20px;height:62px}
 .brand{display:flex;align-items:center;gap:10px;font:italic 500 1.3rem var(--serif);text-decoration:none;margin-right:auto}
-.logo{height:40px;width:auto;display:block}
+.logo{height:40px;width:auto;display:block;mix-blend-mode:multiply}
 .fbrand{display:flex;align-items:center;gap:10px}
-.fbrand .logo{height:36px;filter:invert(1)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .logo{filter:invert(1)}}
-:root[data-theme="dark"] .brand .logo{filter:invert(1)}
+.fbrand .logo{height:36px;filter:invert(1);mix-blend-mode:screen}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .brand .logo{filter:invert(1);mix-blend-mode:screen}}
+:root[data-theme="dark"] .brand .logo{filter:invert(1);mix-blend-mode:screen}
 nav{display:flex;gap:22px}nav a{text-decoration:none;color:var(--mute);font-size:.95rem}nav a:hover{color:var(--ink)}
 .bar .btn{padding:9px 18px;font-size:.9rem}
 .burger{display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:var(--bg);cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;padding:0}
